@@ -1,13 +1,12 @@
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 
-interface ProductCardProps {
-  image: any;
- 
+export interface ProductCardProps {
+  image: StaticImageData;
   name: string;
   product: string;
-  size: string;
   price: string;
-  free:string;
+  free: string;
+  size?: string; // ✅ optional
 }
 
 export const ProductCard = ({
