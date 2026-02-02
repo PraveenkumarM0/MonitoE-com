@@ -19,8 +19,6 @@ export const PetCard = ({
 }: PetCardProps) => {
   return (
     <div className="bg-white rounded-xl shadow-sm p-3 hover:shadow-md transition">
-      
-      {/* Image */}
       <div className="relative w-full aspect-square rounded-lg overflow-hidden">
         <Image
           src={image}
